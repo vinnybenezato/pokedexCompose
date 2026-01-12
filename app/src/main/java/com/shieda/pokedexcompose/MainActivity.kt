@@ -12,14 +12,14 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            PokedexComposeTheme {
-                Scaffold(
-                    modifier = Modifier.fillMaxSize(),
-                    topBar = {},
-                    content = {}
-                )
-
-            }
+//            PokedexComposeTheme {
+//                Scaffold(
+//                    modifier = Modifier.fillMaxSize(),
+//                    topBar = {},
+//                    content = {}
+//                )
+//
+//            }
         }
     }
 }
